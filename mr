@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr. Frias Store & Tecnología</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #f5f5dc; /* beige */
+        color: #000;
+    }
+    header {
+        background-color: #001f3f; /* azul marino */
+        color: white;
+        padding: 15px 0;
+        text-align: center;
+    }
+    header h1 {
+        margin: 0;
+        font-size: 1.8rem;
+    }
+    nav {
+        background-color: #000; /* negro */
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #f5f5dc; /* beige */
+    }
+    section {
+        padding: 20px;
+        text-align: center;
+    }
+    .productos {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .producto {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        padding: 15px;
+        width: 200px;
+    }
+    .producto img {
+        width: 100%;
+        border-radius: 8px;
+    }
+    .whatsapp-btn {
+        display: inline-block;
+        margin-top: 20px;
+        background-color: #25D366;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+    .whatsapp-btn:hover {
+        background-color: #1ebe57;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mr. Frias Store & Tecnología</h1>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="inicio">
+    <h2>Bienvenido a nuestra tienda</h2>
+    <p>Moda masculina y tecnología al mejor precio, con la mejor atención.</p>
+</section>
+
+<section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+        <div class="producto">
+            <img src="https://via.placeholder.com/200" alt="Producto 1">
+            <h3>Producto 1</h3>
+            <p>$999</p>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/200" alt="Producto 2">
+            <h3>Producto 2</h3>
+            <p>$799</p>
+        </div>
+        <div class="producto">
+            <img src="https://via.placeholder.com/200" alt="Producto 3">
+            <h3>Producto 3</h3>
+            <p>$599</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <a class="whatsapp-btn" href="https://wa.me/18095550123" target="_blank">
+        📱 Enviar mensaje por WhatsApp
+    </a>
+</section>
+
+</body>
+</html>
